@@ -61,71 +61,78 @@
 <div class="hero">
   <span class="hero-icon">∇</span>
   <div class="badge-row">
-    <span class="badge badge-math">Векторный анализ</span>
-    <span class="badge badge-run">▶ Rust в браузере</span>
+    <span class="badge badge-math" data-en="Vector calculus">Векторный анализ</span>
+    <span class="badge badge-run" data-en="▶ Rust in the browser">▶ Rust в браузере</span>
     <span class="badge badge-lang">RU / EN</span>
   </div>
   <h1>
-    <span class="line1">Теория поля</span>
+    <span class="line1" data-en="Field Theory">Теория поля</span>
     <span class="line2"></span>
   </h1>
-  <p class="subtitle">Интерактивный курс векторного анализа: градиент, дивергенция, ротор, поток поля, теоремы Остроградского-Гаусса и Стокса. Каждая формула — с математическим набором, каждый пример — с живым Rust-кодом.</p>
+  <p class="subtitle" data-en="An interactive vector calculus course: gradient, divergence, curl, flux, the Divergence (Gauss–Ostrogradsky) theorem and Stokes' theorem. Every formula is typeset, every example comes with live Rust code.">Интерактивный курс векторного анализа: градиент, дивергенция, ротор, поток поля, теоремы Остроградского-Гаусса и Стокса. Каждая формула — с математическим набором, каждый пример — с живым Rust-кодом.</p>
   <div class="stats">
-    <div class="stat"><div class="stat-num">6</div><div class="stat-lbl">модулей</div></div>
-    <div class="stat"><div class="stat-num">∇</div><div class="stat-lbl">оператор набла</div></div>
-    <div class="stat"><div class="stat-num">∯ ∮</div><div class="stat-lbl">поверхностные и контурные интегралы</div></div>
+    <div class="stat"><div class="stat-num">6</div><div class="stat-lbl" data-en="modules">модулей</div></div>
+    <div class="stat"><div class="stat-num">∇</div><div class="stat-lbl" data-en="nabla operator">оператор набла</div></div>
+    <div class="stat"><div class="stat-num">∯ ∮</div><div class="stat-lbl" data-en="surface and line integrals">поверхностные и контурные интегралы</div></div>
   </div>
 </div>
 
 <div class="divider"></div>
 
 <div class="grid-wrap">
-  <div class="section-label">Модули</div>
+  <div class="section-label" data-en="Modules">Модули</div>
   <div class="grid">
 
     <a class="icard" href="01_gradient.html" style="--c:var(--math)">
-      <div class="icard-top"><div class="icard-num">Модуль 01</div><span class="icard-icon">∇</span></div>
-      <h2>Градиент</h2>
-      <p>Скалярное поле, частные производные, направление наискорейшего роста, производная по направлению.</p>
+      <div class="icard-top"><div class="icard-num" data-en="Module 01">Модуль 01</div><span class="icard-icon">∇</span></div>
+      <h2 data-en="Gradient">Градиент</h2>
+      <p data-en="Scalar fields, partial derivatives, direction of steepest ascent, directional derivative.">Скалярное поле, частные производные, направление наискорейшего роста, производная по направлению.</p>
       <div class="icard-footer"><span class="pill">∇f</span><span class="pill hi">∂f/∂x</span><span class="pill">grad</span></div>
     </a>
 
     <a class="icard" href="02_divergence.html" style="--c:var(--green)">
-      <div class="icard-top"><div class="icard-num">Модуль 02</div><span class="icard-icon">∇·</span></div>
-      <h2>Дивергенция</h2>
-      <p>Векторное поле, скалярная мера расходимости, точечные источники и стоки, физический смысл.</p>
-      <div class="icard-footer"><span class="pill">∇·F</span><span class="pill hi">div</span><span class="pill">источники</span></div>
+      <div class="icard-top"><div class="icard-num" data-en="Module 02">Модуль 02</div><span class="icard-icon">∇·</span></div>
+      <h2 data-en="Divergence">Дивергенция</h2>
+      <p data-en="Vector fields, a scalar measure of spreading, point sources and sinks, physical meaning.">Векторное поле, скалярная мера расходимости, точечные источники и стоки, физический смысл.</p>
+      <div class="icard-footer"><span class="pill">∇·F</span><span class="pill hi">div</span><span class="pill" data-en="sources">источники</span></div>
     </a>
 
     <a class="icard" href="03_curl.html" style="--c:var(--amber)">
-      <div class="icard-top"><div class="icard-num">Модуль 03</div><span class="icard-icon">∇×</span></div>
-      <h2>Ротор</h2>
-      <p>Вихревое поле, циркуляция, ротор как мера вращения, безвихревые и соленоидальные поля.</p>
+      <div class="icard-top"><div class="icard-num" data-en="Module 03">Модуль 03</div><span class="icard-icon">∇×</span></div>
+      <h2 data-en="Curl">Ротор</h2>
+      <p data-en="Rotational fields, circulation, curl as a measure of rotation, irrotational and solenoidal fields.">Вихревое поле, циркуляция, ротор как мера вращения, безвихревые и соленоидальные поля.</p>
       <div class="icard-footer"><span class="pill">∇×F</span><span class="pill hi">rot</span><span class="pill">curl</span></div>
     </a>
 
     <a class="icard" href="04_flux.html" style="--c:var(--purple)">
-      <div class="icard-top"><div class="icard-num">Модуль 04</div><span class="icard-icon">∯</span></div>
-      <h2>Поток поля</h2>
-      <p>Поверхностные интегралы векторного поля, поток через замкнутую поверхность, геометрический смысл.</p>
+      <div class="icard-top"><div class="icard-num" data-en="Module 04">Модуль 04</div><span class="icard-icon">∯</span></div>
+      <h2 data-en="Flux">Поток поля</h2>
+      <p data-en="Surface integrals of vector fields, flux through a closed surface, geometric meaning.">Поверхностные интегралы векторного поля, поток через замкнутую поверхность, геометрический смысл.</p>
       <div class="icard-footer"><span class="pill">∯ F·n dS</span><span class="pill hi">flux</span><span class="pill">dS</span></div>
     </a>
 
     <a class="icard" href="05_gauss.html" style="--c:var(--coral)">
-      <div class="icard-top"><div class="icard-num">Модуль 05</div><span class="icard-icon">∭→∯</span></div>
-      <h2>Теорема Остроградского-Гаусса</h2>
-      <p>Связь объёмного интеграла дивергенции с поверхностным интегралом потока. Доказательство и применения.</p>
-      <div class="icard-footer"><span class="pill">∭ div F dV</span><span class="pill hi">∯ F·n dS</span><span class="pill">Гаусс</span></div>
+      <div class="icard-top"><div class="icard-num" data-en="Module 05">Модуль 05</div><span class="icard-icon">∭→∯</span></div>
+      <h2 data-en="Divergence Theorem (Gauss–Ostrogradsky)">Теорема Остроградского-Гаусса</h2>
+      <p data-en="Relating the volume integral of divergence to the surface flux integral. Proof and applications.">Связь объёмного интеграла дивергенции с поверхностным интегралом потока. Доказательство и применения.</p>
+      <div class="icard-footer"><span class="pill">∭ div F dV</span><span class="pill hi">∯ F·n dS</span><span class="pill" data-en="Gauss">Гаусс</span></div>
     </a>
 
     <a class="icard" href="06_stokes.html" style="--c:var(--pink)">
-      <div class="icard-top"><div class="icard-num">Модуль 06</div><span class="icard-icon">∮→∯</span></div>
-      <h2>Теорема Стокса</h2>
-      <p>Связь контурного интеграла с поверхностным интегралом ротора. Классификация полей, потенциал.</p>
-      <div class="icard-footer"><span class="pill">∮ F·dr</span><span class="pill hi">∯ rot F·n dS</span><span class="pill">Стокс</span></div>
+      <div class="icard-top"><div class="icard-num" data-en="Module 06">Модуль 06</div><span class="icard-icon">∮→∯</span></div>
+      <h2 data-en="Stokes' Theorem">Теорема Стокса</h2>
+      <p data-en="Relating a line integral to the surface integral of curl. Classifying fields, potentials.">Связь контурного интеграла с поверхностным интегралом ротора. Классификация полей, потенциал.</p>
+      <div class="icard-footer"><span class="pill">∮ F·dr</span><span class="pill hi">∯ rot F·n dS</span><span class="pill" data-en="Stokes">Стокс</span></div>
     </a>
 
   </div>
 </div>
+<script>
+  (function(){
+    var ru=document.title, en='Field Theory: Stokes and Gauss–Ostrogradsky';
+    function t(){ document.title = window.LANG==='en' ? en : ru; }
+    window.onLangChange=t; t();
+  })();
+</script>
 </body>
 </html>
